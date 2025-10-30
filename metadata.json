@@ -1,0 +1,7 @@
+{
+  "name": "Copy of AI Skin Analyzer",
+  "description": "An AI-powered application that analyzes your skin based on photos and a lifestyle questionnaire. Get personalized ratings, summaries, and a custom skincare routine.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
